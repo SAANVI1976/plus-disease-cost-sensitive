@@ -1,7 +1,8 @@
 """Shared paths, feature lists and model definitions.
 
-Set DATA_DIR to the folder that holds the downloaded datasets and WORK_DIR to a folder
-for intermediate files. Both default to folders next to this repository.
+All files sit in one folder (this repository). By default the datasets are read from data/,
+intermediate files go to work/, and result files are written next to the scripts.
+Set DATA_DIR, WORK_DIR or RESULTS_DIR to use other folders.
 """
 import os
 import numpy as np
@@ -15,10 +16,10 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.svm import SVC
 from sklearn.linear_model import LogisticRegression
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.environ.get("DATA_DIR", os.path.join(ROOT, "data"))
 WORK_DIR = os.environ.get("WORK_DIR", os.path.join(ROOT, "work"))
-RESULTS_DIR = os.environ.get("RESULTS_DIR", os.path.join(ROOT, "results"))
+RESULTS_DIR = os.environ.get("RESULTS_DIR", ROOT)
 for d in (WORK_DIR, RESULTS_DIR):
     os.makedirs(d, exist_ok=True)
 

@@ -30,7 +30,8 @@ pip install -r requirements.txt
 
 ## Running the analysis
 
-Run the scripts in order from the `src` folder:
+Run the scripts in order from the repository folder (for example `python 01_prepare_farfum.py`).
+Result files are written into the same folder:
 
 | Script | What it does | Output |
 | --- | --- | --- |
@@ -39,23 +40,23 @@ Run the scripts in order from the `src` folder:
 | `03_deep_features.py` | ResNet-50 features per image | `work/emb_rop.npy` |
 | `04_cross_validation.py vessel` and `04_cross_validation.py deep` | 5-fold cross-validation grouped by infant, repeated 5 times, with a nested threshold for 95% sensitivity | `work/cv_results.pkl`, `work/cv_results_dl.pkl` |
 | `05_utility_equivalence.py` | Checks that the utility-matrix decision equals the threshold rule p > 1/(2+x) | printed |
-| `06_results_tables.py` | All metrics with bootstrap confidence intervals over infants | `results/rop_results_both_feature_sets.csv` |
-| `07_vessel_features_by_infant.py` | Tortuosity and width of the main vessels per infant | `results/vessel_features_by_infant.csv` |
-| `08_external_validation.py` | Tests every model on the Ostrava dataset | `results/external_czech_results.csv` |
+| `06_results_tables.py` | All metrics with bootstrap confidence intervals over infants | `rop_results_both_feature_sets.csv` |
+| `07_vessel_features_by_infant.py` | Tortuosity and width of the main vessels per infant | `vessel_features_by_infant.csv` |
+| `08_external_validation.py` | Tests every model on the Ostrava dataset | `external_czech_results.csv` |
 | `09_vessel_check.py` | Summarizes the blinded visual check of the vessel detector | printed |
-| `10_figures.py` | Draws Figures 1 to 5 | `results/*.png` |
+| `10_figures.py` | Draws Figures 1 to 5 | the five `.png` figures |
 
 Cross-validation is the slowest step (roughly 10 to 30 minutes per feature set on a laptop).
 All random seeds are fixed.
 
 ## Results included
 
-- `results/rop_results_both_feature_sets.csv`: every model, decision rule and feature set on FARFUM-RoP
-- `results/external_czech_results.csv`: the external test
-- `results/czech_external_sample.csv`: the 2,414 Ostrava images used in the external test
-- `results/vessel_check_scores_unblinded.csv`: the blinded vessel-detector scores with the image labels
-- `results/vessel_features_by_infant.csv`: per-infant vessel measurements
-- Figures 1 to 5 (`results/*.png`). Figure 1 shows four FARFUM-RoP images (Akbari et al. 2024, *Scientific Data*, doi:10.1038/s41597-024-03897-7), reproduced with credit to the dataset's creators.
+- `rop_results_both_feature_sets.csv`: every model, decision rule and feature set on FARFUM-RoP
+- `external_czech_results.csv`: the external test
+- `czech_external_sample.csv`: the 2,414 Ostrava images used in the external test
+- `vessel_check_scores_unblinded.csv`: the blinded vessel-detector scores with the image labels
+- `vessel_features_by_infant.csv`: per-infant vessel measurements
+- Figures 1 to 5 (the `.png` files). Figure 1 shows four FARFUM-RoP images (Akbari et al. 2024, *Scientific Data*, doi:10.1038/s41597-024-03897-7), reproduced with credit to the dataset's creators.
 
 ## Software
 
