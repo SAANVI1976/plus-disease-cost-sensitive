@@ -1,0 +1,91 @@
+features,model,rule,threshold,sensitivity,specificity,plus_infants_flagged,other_infants_flagged,auc,auc_per_plus_infant
+vessel,Decision tree,No penalty,0.5,0.463,0.949,3/3,44/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Utility matrix x=1,0.333,0.583,0.886,3/3,105/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Utility matrix x=2,0.25,0.595,0.885,3/3,107/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Utility matrix x=3,0.2,0.595,0.885,3/3,107/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Weighted training x=1,0.5,0.574,0.901,3/3,68/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Weighted training x=2,0.5,0.544,0.935,3/3,55/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Weighted training x=3,0.5,0.585,0.912,3/3,83/185,0.773,0.73 / 0.90 / 0.88
+vessel,Decision tree,Tuned on FARFUM for 95% sensitivity,0.0,1.0,0.0,3/3,185/185,0.773,0.73 / 0.90 / 0.88
+vessel,Random forest,No penalty,0.5,0.501,0.974,3/3,22/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Utility matrix x=1,0.333,0.576,0.931,3/3,49/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Utility matrix x=2,0.25,0.617,0.889,3/3,68/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Utility matrix x=3,0.2,0.652,0.848,3/3,86/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Weighted training x=1,0.5,0.544,0.962,3/3,32/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Weighted training x=2,0.5,0.569,0.953,3/3,39/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Weighted training x=3,0.5,0.588,0.948,3/3,43/185,0.843,0.79 / 0.98 / 0.97
+vessel,Random forest,Tuned on FARFUM for 95% sensitivity,0.035,0.941,0.324,3/3,181/185,0.843,0.79 / 0.98 / 0.97
+vessel,Gradient boosted trees,No penalty,0.5,0.517,0.966,3/3,33/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Utility matrix x=1,0.333,0.556,0.943,3/3,48/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Utility matrix x=2,0.25,0.577,0.923,3/3,59/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Utility matrix x=3,0.2,0.591,0.904,3/3,68/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Weighted training x=1,0.5,0.552,0.961,3/3,35/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Weighted training x=2,0.5,0.569,0.951,3/3,44/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Weighted training x=3,0.5,0.583,0.951,3/3,44/185,0.856,0.81 / 0.97 / 0.96
+vessel,Gradient boosted trees,Tuned on FARFUM for 95% sensitivity,0.019,0.987,0.203,3/3,185/185,0.856,0.81 / 0.97 / 0.96
+vessel,Nearest neighbors,No penalty,0.5,0.396,0.962,3/3,34/185,0.774,0.71 / 0.96 / 0.93
+vessel,Nearest neighbors,Utility matrix x=1,0.333,0.453,0.917,3/3,60/185,0.774,0.71 / 0.96 / 0.93
+vessel,Nearest neighbors,Utility matrix x=2,0.25,0.542,0.863,3/3,89/185,0.774,0.71 / 0.96 / 0.93
+vessel,Nearest neighbors,Utility matrix x=3,0.2,0.542,0.863,3/3,89/185,0.774,0.71 / 0.96 / 0.93
+vessel,Nearest neighbors,Tuned on FARFUM for 95% sensitivity,0.0,1.0,0.0,3/3,185/185,0.774,0.71 / 0.96 / 0.93
+vessel,Support vector machine,No penalty,0.5,0.34,0.987,3/3,12/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Utility matrix x=1,0.333,0.496,0.963,3/3,37/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Utility matrix x=2,0.25,0.588,0.932,3/3,59/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Utility matrix x=3,0.2,0.631,0.897,3/3,77/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Weighted training x=1,0.5,0.237,0.994,3/3,6/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Weighted training x=2,0.5,0.238,0.993,3/3,8/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Weighted training x=3,0.5,0.234,0.994,3/3,6/185,0.852,0.82 / 0.95 / 0.94
+vessel,Support vector machine,Tuned on FARFUM for 95% sensitivity,0.029,0.971,0.3,3/3,183/185,0.852,0.82 / 0.95 / 0.94
+vessel,Logistic regression,No penalty,0.5,0.486,0.779,3/3,76/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Utility matrix x=1,0.333,0.603,0.712,3/3,93/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Utility matrix x=2,0.25,0.682,0.661,3/3,106/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Utility matrix x=3,0.2,0.717,0.61,3/3,123/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Weighted training x=1,0.5,0.576,0.743,3/3,87/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Weighted training x=2,0.5,0.63,0.711,3/3,95/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Weighted training x=3,0.5,0.653,0.686,3/3,106/185,0.719,0.66 / 0.94 / 0.85
+vessel,Logistic regression,Tuned on FARFUM for 95% sensitivity,0.022,0.981,0.064,3/3,185/185,0.719,0.66 / 0.94 / 0.85
+deep,Decision tree,No penalty,0.5,0.31,0.804,3/3,122/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Utility matrix x=1,0.333,0.393,0.732,3/3,151/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Utility matrix x=2,0.25,0.45,0.713,3/3,154/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Utility matrix x=3,0.2,0.45,0.708,3/3,157/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Weighted training x=1,0.5,0.453,0.729,3/3,157/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Weighted training x=2,0.5,0.498,0.724,3/3,164/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Weighted training x=3,0.5,0.533,0.681,3/3,154/185,0.607,0.62 / 0.53 / 0.59
+deep,Decision tree,Tuned on FARFUM for 95% sensitivity,0.0,1.0,0.0,3/3,185/185,0.607,0.62 / 0.53 / 0.59
+deep,Random forest,No penalty,0.5,0.078,0.993,3/3,9/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Utility matrix x=1,0.333,0.37,0.873,3/3,90/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Utility matrix x=2,0.25,0.558,0.705,3/3,147/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Utility matrix x=3,0.2,0.682,0.538,3/3,171/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Weighted training x=1,0.5,0.192,0.962,3/3,38/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Weighted training x=2,0.5,0.302,0.928,3/3,64/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Weighted training x=3,0.5,0.305,0.915,3/3,72/185,0.668,0.68 / 0.61 / 0.59
+deep,Random forest,Tuned on FARFUM for 95% sensitivity,0.099,0.924,0.127,3/3,185/185,0.668,0.68 / 0.61 / 0.59
+deep,Gradient boosted trees,No penalty,0.5,0.218,0.934,3/3,59/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Utility matrix x=1,0.333,0.362,0.859,3/3,94/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Utility matrix x=2,0.25,0.458,0.789,3/3,123/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Utility matrix x=3,0.2,0.529,0.738,3/3,136/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Weighted training x=1,0.5,0.32,0.891,3/3,84/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Weighted training x=2,0.5,0.374,0.854,3/3,95/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Weighted training x=3,0.5,0.452,0.813,3/3,107/185,0.664,0.67 / 0.66 / 0.58
+deep,Gradient boosted trees,Tuned on FARFUM for 95% sensitivity,0.045,0.878,0.24,3/3,184/185,0.664,0.67 / 0.66 / 0.58
+deep,Nearest neighbors,No penalty,0.5,0.165,0.984,3/3,24/185,0.669,0.70 / 0.54 / 0.59
+deep,Nearest neighbors,Utility matrix x=1,0.333,0.277,0.934,3/3,66/185,0.669,0.70 / 0.54 / 0.59
+deep,Nearest neighbors,Utility matrix x=2,0.25,0.456,0.807,3/3,126/185,0.669,0.70 / 0.54 / 0.59
+deep,Nearest neighbors,Utility matrix x=3,0.2,0.456,0.807,3/3,126/185,0.669,0.70 / 0.54 / 0.59
+deep,Nearest neighbors,Tuned on FARFUM for 95% sensitivity,0.027,0.817,0.296,3/3,185/185,0.669,0.70 / 0.54 / 0.59
+deep,Support vector machine,No penalty,0.5,0.374,0.919,3/3,66/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Utility matrix x=1,0.333,0.448,0.88,3/3,86/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Utility matrix x=2,0.25,0.498,0.843,3/3,100/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Utility matrix x=3,0.2,0.529,0.801,3/3,112/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Weighted training x=1,0.5,0.326,0.944,3/3,51/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Weighted training x=2,0.5,0.312,0.951,3/3,46/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Weighted training x=3,0.5,0.3,0.955,3/3,44/185,0.737,0.74 / 0.74 / 0.70
+deep,Support vector machine,Tuned on FARFUM for 95% sensitivity,0.021,0.822,0.436,3/3,173/185,0.737,0.74 / 0.74 / 0.70
+deep,Logistic regression,No penalty,0.5,0.388,0.919,3/3,67/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Utility matrix x=1,0.333,0.431,0.885,3/3,82/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Utility matrix x=2,0.25,0.459,0.858,3/3,92/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Utility matrix x=3,0.2,0.486,0.84,3/3,99/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Weighted training x=1,0.5,0.436,0.882,3/3,81/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Weighted training x=2,0.5,0.461,0.857,3/3,91/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Weighted training x=3,0.5,0.493,0.83,3/3,106/185,0.716,0.72 / 0.80 / 0.57
+deep,Logistic regression,Tuned on FARFUM for 95% sensitivity,0.006,0.797,0.45,3/3,171/185,0.716,0.72 / 0.80 / 0.57

@@ -1,0 +1,91 @@
+features,model,rule,accuracy,sensitivity,sens_lo,sens_hi,specificity,spec_lo,spec_hi,auc,plus_infants_flagged,nonplus_infants_flagged
+Vessel measurements,Decision tree,No penalty (threshold 0.5),0.871,0.568,0.393,0.734,0.936,0.919,0.953,0.824,0.933,0.577
+Vessel measurements,Decision tree,Utility matrix x=1 (threshold 1/3),0.857,0.599,0.421,0.765,0.913,0.891,0.934,0.824,0.973,0.668
+Vessel measurements,Decision tree,Utility matrix x=2 (threshold 1/4),0.84,0.661,0.491,0.823,0.879,0.852,0.906,0.824,1.0,0.743
+Vessel measurements,Decision tree,Utility matrix x=3 (threshold 1/5),0.834,0.674,0.5,0.831,0.869,0.841,0.897,0.824,1.0,0.777
+Vessel measurements,Decision tree,Weighted training x=1,0.844,0.605,0.419,0.789,0.895,0.873,0.918,0.814,0.96,0.77
+Vessel measurements,Decision tree,Weighted training x=2,0.837,0.647,0.485,0.816,0.878,0.851,0.904,0.811,1.0,0.781
+Vessel measurements,Decision tree,Weighted training x=3,0.805,0.672,0.521,0.827,0.834,0.806,0.864,0.802,1.0,0.883
+Vessel measurements,Decision tree,Threshold tuned on inner folds (95% sens. target),0.177,1.0,1.0,1.0,0.0,0.0,0.0,0.824,1.0,1.0
+Vessel measurements,Random forest,No penalty (threshold 0.5),0.894,0.504,0.315,0.694,0.978,0.968,0.988,0.88,0.867,0.302
+Vessel measurements,Random forest,Utility matrix x=1 (threshold 1/3),0.886,0.645,0.448,0.847,0.938,0.918,0.956,0.88,1.0,0.562
+Vessel measurements,Random forest,Utility matrix x=2 (threshold 1/4),0.862,0.709,0.5,0.9,0.895,0.865,0.922,0.88,1.0,0.702
+Vessel measurements,Random forest,Utility matrix x=3 (threshold 1/5),0.835,0.74,0.536,0.912,0.856,0.823,0.89,0.88,1.0,0.815
+Vessel measurements,Random forest,Weighted training x=1,0.89,0.587,0.396,0.784,0.956,0.94,0.97,0.879,1.0,0.475
+Vessel measurements,Random forest,Weighted training x=2,0.885,0.623,0.428,0.83,0.942,0.923,0.959,0.877,1.0,0.547
+Vessel measurements,Random forest,Weighted training x=3,0.876,0.654,0.46,0.852,0.924,0.899,0.946,0.875,1.0,0.592
+Vessel measurements,Random forest,Threshold tuned on inner folds (95% sens. target),0.45,0.968,0.941,0.992,0.338,0.283,0.399,0.88,1.0,1.0
+Vessel measurements,Gradient boosted trees,No penalty (threshold 0.5),0.888,0.535,0.353,0.715,0.964,0.952,0.975,0.846,0.933,0.453
+Vessel measurements,Gradient boosted trees,Utility matrix x=1 (threshold 1/3),0.879,0.61,0.42,0.793,0.938,0.919,0.955,0.846,0.987,0.574
+Vessel measurements,Gradient boosted trees,Utility matrix x=2 (threshold 1/4),0.874,0.647,0.46,0.823,0.923,0.902,0.944,0.846,1.0,0.615
+Vessel measurements,Gradient boosted trees,Utility matrix x=3 (threshold 1/5),0.861,0.66,0.467,0.841,0.904,0.879,0.928,0.846,1.0,0.668
+Vessel measurements,Gradient boosted trees,Weighted training x=1,0.884,0.594,0.41,0.777,0.946,0.929,0.962,0.85,1.0,0.498
+Vessel measurements,Gradient boosted trees,Weighted training x=2,0.881,0.635,0.444,0.82,0.934,0.914,0.952,0.854,1.0,0.589
+Vessel measurements,Gradient boosted trees,Weighted training x=3,0.874,0.648,0.455,0.835,0.923,0.901,0.943,0.855,1.0,0.657
+Vessel measurements,Gradient boosted trees,Threshold tuned on inner folds (95% sens. target),0.267,0.98,0.958,0.997,0.113,0.085,0.144,0.846,1.0,1.0
+Vessel measurements,Nearest neighbors,No penalty (threshold 0.5),0.882,0.448,0.274,0.624,0.976,0.966,0.984,0.843,0.867,0.358
+Vessel measurements,Nearest neighbors,Utility matrix x=1 (threshold 1/3),0.877,0.528,0.34,0.711,0.952,0.94,0.964,0.843,0.933,0.585
+Vessel measurements,Nearest neighbors,Utility matrix x=2 (threshold 1/4),0.852,0.604,0.415,0.783,0.905,0.886,0.926,0.843,0.933,0.789
+Vessel measurements,Nearest neighbors,Utility matrix x=3 (threshold 1/5),0.852,0.604,0.415,0.783,0.905,0.886,0.926,0.843,0.933,0.789
+Vessel measurements,Nearest neighbors,Threshold tuned on inner folds (95% sens. target),0.177,1.0,1.0,1.0,0.0,0.0,0.0,0.843,1.0,1.0
+Vessel measurements,Support vector machine,No penalty (threshold 0.5),0.899,0.555,0.372,0.726,0.974,0.962,0.984,0.878,0.867,0.347
+Vessel measurements,Support vector machine,Utility matrix x=1 (threshold 1/3),0.896,0.624,0.436,0.788,0.955,0.94,0.969,0.878,0.987,0.509
+Vessel measurements,Support vector machine,Utility matrix x=2 (threshold 1/4),0.887,0.654,0.456,0.818,0.937,0.919,0.955,0.878,1.0,0.608
+Vessel measurements,Support vector machine,Utility matrix x=3 (threshold 1/5),0.873,0.684,0.487,0.842,0.913,0.893,0.935,0.878,1.0,0.702
+Vessel measurements,Support vector machine,Weighted training x=1,0.89,0.539,0.364,0.708,0.966,0.951,0.979,0.872,0.933,0.434
+Vessel measurements,Support vector machine,Weighted training x=2,0.887,0.527,0.348,0.697,0.964,0.948,0.978,0.87,0.96,0.442
+Vessel measurements,Support vector machine,Weighted training x=3,0.885,0.514,0.341,0.682,0.965,0.948,0.978,0.868,0.987,0.426
+Vessel measurements,Support vector machine,Threshold tuned on inner folds (95% sens. target),0.425,0.962,0.916,0.998,0.309,0.254,0.373,0.878,1.0,1.0
+Vessel measurements,Logistic regression,No penalty (threshold 0.5),0.879,0.462,0.286,0.623,0.969,0.958,0.98,0.828,0.813,0.411
+Vessel measurements,Logistic regression,Utility matrix x=1 (threshold 1/3),0.867,0.568,0.394,0.717,0.931,0.913,0.95,0.828,0.933,0.634
+Vessel measurements,Logistic regression,Utility matrix x=2 (threshold 1/4),0.856,0.644,0.448,0.795,0.902,0.879,0.925,0.828,0.933,0.732
+Vessel measurements,Logistic regression,Utility matrix x=3 (threshold 1/5),0.833,0.69,0.503,0.836,0.864,0.832,0.894,0.828,0.96,0.792
+Vessel measurements,Logistic regression,Weighted training x=1,0.87,0.582,0.409,0.736,0.932,0.914,0.951,0.831,0.933,0.585
+Vessel measurements,Logistic regression,Weighted training x=2,0.856,0.63,0.455,0.789,0.905,0.882,0.929,0.831,0.933,0.706
+Vessel measurements,Logistic regression,Weighted training x=3,0.843,0.685,0.511,0.827,0.877,0.85,0.906,0.831,0.947,0.789
+Vessel measurements,Logistic regression,Threshold tuned on inner folds (95% sens. target),0.262,0.962,0.908,1.0,0.111,0.082,0.143,0.828,1.0,1.0
+ResNet-50 (deep),Decision tree,No penalty (threshold 0.5),0.799,0.355,0.255,0.464,0.895,0.876,0.914,0.693,0.987,0.774
+ResNet-50 (deep),Decision tree,Utility matrix x=1 (threshold 1/3),0.78,0.45,0.365,0.558,0.852,0.829,0.875,0.693,1.0,0.872
+ResNet-50 (deep),Decision tree,Utility matrix x=2 (threshold 1/4),0.762,0.501,0.415,0.599,0.819,0.795,0.842,0.693,1.0,0.928
+ResNet-50 (deep),Decision tree,Utility matrix x=3 (threshold 1/5),0.754,0.518,0.436,0.615,0.804,0.779,0.829,0.693,1.0,0.936
+ResNet-50 (deep),Decision tree,Weighted training x=1,0.778,0.451,0.366,0.562,0.849,0.826,0.872,0.686,0.987,0.834
+ResNet-50 (deep),Decision tree,Weighted training x=2,0.758,0.492,0.397,0.596,0.816,0.792,0.839,0.698,0.96,0.909
+ResNet-50 (deep),Decision tree,Weighted training x=3,0.739,0.515,0.438,0.602,0.787,0.76,0.815,0.689,0.987,0.925
+ResNet-50 (deep),Decision tree,Threshold tuned on inner folds (95% sens. target),0.177,1.0,1.0,1.0,0.0,0.0,0.0,0.693,1.0,1.0
+ResNet-50 (deep),Random forest,No penalty (threshold 0.5),0.845,0.139,0.042,0.265,0.997,0.994,1.0,0.846,0.613,0.045
+ResNet-50 (deep),Random forest,Utility matrix x=1 (threshold 1/3),0.864,0.402,0.277,0.539,0.964,0.946,0.979,0.846,1.0,0.343
+ResNet-50 (deep),Random forest,Utility matrix x=2 (threshold 1/4),0.832,0.6,0.497,0.702,0.882,0.848,0.916,0.846,1.0,0.668
+ResNet-50 (deep),Random forest,Utility matrix x=3 (threshold 1/5),0.786,0.729,0.668,0.797,0.798,0.758,0.842,0.846,1.0,0.845
+ResNet-50 (deep),Random forest,Weighted training x=1,0.86,0.263,0.134,0.42,0.989,0.982,0.995,0.857,0.853,0.162
+ResNet-50 (deep),Random forest,Weighted training x=2,0.864,0.341,0.201,0.488,0.977,0.967,0.986,0.859,0.907,0.287
+ResNet-50 (deep),Random forest,Weighted training x=3,0.868,0.425,0.272,0.569,0.964,0.949,0.978,0.86,0.92,0.366
+ResNet-50 (deep),Random forest,Threshold tuned on inner folds (95% sens. target),0.477,0.959,0.944,0.976,0.373,0.328,0.42,0.846,1.0,0.996
+ResNet-50 (deep),Gradient boosted trees,No penalty (threshold 0.5),0.86,0.311,0.188,0.457,0.978,0.967,0.988,0.844,0.933,0.268
+ResNet-50 (deep),Gradient boosted trees,Utility matrix x=1 (threshold 1/3),0.853,0.445,0.321,0.584,0.941,0.919,0.962,0.844,1.0,0.468
+ResNet-50 (deep),Gradient boosted trees,Utility matrix x=2 (threshold 1/4),0.845,0.543,0.435,0.658,0.91,0.88,0.939,0.844,1.0,0.592
+ResNet-50 (deep),Gradient boosted trees,Utility matrix x=3 (threshold 1/5),0.829,0.6,0.489,0.712,0.879,0.844,0.914,0.844,1.0,0.675
+ResNet-50 (deep),Gradient boosted trees,Weighted training x=1,0.859,0.415,0.284,0.551,0.955,0.933,0.974,0.847,0.947,0.396
+ResNet-50 (deep),Gradient boosted trees,Weighted training x=2,0.853,0.475,0.343,0.602,0.935,0.91,0.957,0.848,0.947,0.513
+ResNet-50 (deep),Gradient boosted trees,Weighted training x=3,0.847,0.524,0.399,0.642,0.917,0.889,0.943,0.846,0.973,0.6
+ResNet-50 (deep),Gradient boosted trees,Threshold tuned on inner folds (95% sens. target),0.386,0.972,0.948,0.996,0.26,0.219,0.302,0.844,1.0,0.992
+ResNet-50 (deep),Nearest neighbors,No penalty (threshold 0.5),0.845,0.205,0.102,0.325,0.983,0.974,0.991,0.804,0.747,0.215
+ResNet-50 (deep),Nearest neighbors,Utility matrix x=1 (threshold 1/3),0.842,0.385,0.263,0.513,0.94,0.915,0.962,0.804,0.947,0.536
+ResNet-50 (deep),Nearest neighbors,Utility matrix x=2 (threshold 1/4),0.803,0.61,0.492,0.735,0.845,0.805,0.88,0.804,0.96,0.8
+ResNet-50 (deep),Nearest neighbors,Utility matrix x=3 (threshold 1/5),0.803,0.61,0.492,0.735,0.845,0.805,0.88,0.804,0.96,0.8
+ResNet-50 (deep),Nearest neighbors,Threshold tuned on inner folds (95% sens. target),0.188,0.997,0.992,1.0,0.013,0.006,0.022,0.804,1.0,1.0
+ResNet-50 (deep),Support vector machine,No penalty (threshold 0.5),0.877,0.584,0.451,0.713,0.941,0.913,0.963,0.895,1.0,0.475
+ResNet-50 (deep),Support vector machine,Utility matrix x=1 (threshold 1/3),0.865,0.674,0.55,0.783,0.906,0.871,0.937,0.895,1.0,0.574
+ResNet-50 (deep),Support vector machine,Utility matrix x=2 (threshold 1/4),0.852,0.715,0.596,0.814,0.882,0.842,0.918,0.895,1.0,0.623
+ResNet-50 (deep),Support vector machine,Utility matrix x=3 (threshold 1/5),0.838,0.743,0.631,0.836,0.858,0.816,0.899,0.895,1.0,0.675
+ResNet-50 (deep),Support vector machine,Weighted training x=1,0.874,0.56,0.427,0.7,0.942,0.919,0.962,0.893,0.987,0.498
+ResNet-50 (deep),Support vector machine,Weighted training x=2,0.875,0.564,0.436,0.7,0.943,0.917,0.964,0.893,0.987,0.46
+ResNet-50 (deep),Support vector machine,Weighted training x=3,0.876,0.565,0.443,0.698,0.943,0.919,0.964,0.893,0.987,0.46
+ResNet-50 (deep),Support vector machine,Threshold tuned on inner folds (95% sens. target),0.583,0.957,0.93,0.987,0.503,0.445,0.563,0.895,1.0,0.974
+ResNet-50 (deep),Logistic regression,No penalty (threshold 0.5),0.883,0.572,0.446,0.701,0.95,0.92,0.974,0.875,1.0,0.377
+ResNet-50 (deep),Logistic regression,Utility matrix x=1 (threshold 1/3),0.875,0.646,0.527,0.764,0.925,0.89,0.956,0.875,1.0,0.502
+ResNet-50 (deep),Logistic regression,Utility matrix x=2 (threshold 1/4),0.861,0.688,0.576,0.797,0.898,0.859,0.936,0.875,1.0,0.566
+ResNet-50 (deep),Logistic regression,Utility matrix x=3 (threshold 1/5),0.853,0.721,0.613,0.829,0.881,0.838,0.923,0.875,1.0,0.615
+ResNet-50 (deep),Logistic regression,Weighted training x=1,0.873,0.643,0.527,0.763,0.923,0.887,0.955,0.873,1.0,0.498
+ResNet-50 (deep),Logistic regression,Weighted training x=2,0.862,0.678,0.567,0.79,0.902,0.862,0.938,0.872,1.0,0.581
+ResNet-50 (deep),Logistic regression,Weighted training x=3,0.849,0.699,0.592,0.81,0.882,0.838,0.923,0.87,1.0,0.653
+ResNet-50 (deep),Logistic regression,Threshold tuned on inner folds (95% sens. target),0.329,0.985,0.967,1.0,0.188,0.151,0.23,0.875,1.0,0.996
